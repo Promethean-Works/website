@@ -9,7 +9,7 @@ Thanks for helping out! This guide covers how changes get into Promethean Works 
 1. **Branch from an up-to-date `main`.** Name it `<type>/<short-description>`, using the same types as commits (below).
 2. **Commit** in small, focused steps. Individual commit messages are free-form, because the PR is squashed.
 3. **Open a pull request** against `main`. Use the template and fill in the testing section.
-4. **CI must pass** (`ci-ok` and `pr-title`), and all review conversations must be resolved.
+4. **CI must pass** (`pr-title`), and all review conversations must be resolved.
 5. **Squash-merge.** The PR title becomes the commit on `main`, and the branch is deleted automatically.
 
 ```bash
