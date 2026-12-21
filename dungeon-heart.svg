@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Dungeon Heart mark">
+  <rect width="64" height="64" rx="14" fill="#6a5f57"/>
+  <path fill="#ea580c" d="M32 12C23 12 16 20 16 30c0 10 16 22 16 22s16-12 16-22c0-10-7-18-16-30z"/>
+  <circle cx="32" cy="34" r="7" fill="#faf6f2"/>
+</svg>
