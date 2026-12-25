@@ -1,6 +1,6 @@
-# Contributing to Promethean Works website
+# Contributing to Promethean Forge website
 
-Thanks for helping out! This guide covers how changes get into Promethean Works website.
+Thanks for helping out! This guide covers how changes get into Promethean Forge website.
 
 ## Workflow
 

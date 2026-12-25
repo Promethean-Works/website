@@ -4,7 +4,7 @@
 
 **Please don't open public issues for security problems.**
 
-Report privately through GitHub: [**Report a vulnerability**](https://github.com/Promethean-Works/website/security/advisories/new). Include:
+Report privately through GitHub: [**Report a vulnerability**](https://github.com/PrometheanForgeStudio/website/security/advisories/new). Include:
 
 - the affected version or commit;
 - steps to reproduce, or a proof of concept;
@@ -14,7 +14,7 @@ You'll get an acknowledgement within 7 days. A fix and an advisory will be coord
 
 ## Supported versions
 
-Promethean Works website is pre-1.0. Only the latest commit on `main` gets security fixes.
+Promethean Forge website is pre-1.0. Only the latest commit on `main` gets security fixes.
 
 ## Known-vulnerability monitoring
 

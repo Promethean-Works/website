@@ -122,7 +122,7 @@
     <path d="M32 27c3.500 3.500 5.500 6 5.500 8.500a5.500 5.500 0 0 1-11 0c0-2.500 2-5 5.500-8.500z" fill="#ea580c"/>
   </g>
   <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" fill="#f4ede7">
-    <text x="760" y="226" font-size="96" font-weight="700" letter-spacing="-2">Promethean Works</text>
+    <text x="760" y="226" font-size="96" font-weight="700" letter-spacing="-2">Promethean Forge</text>
     <text x="764" y="290" font-size="38" fill="#fb923c">Tools worth keeping fire for.</text>
     <text x="764" y="348" font-size="28" fill="#a89a8f">Home of Athena, a self-hosted home server dashboard.</text>
   </g>
