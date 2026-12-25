@@ -1,6 +1,6 @@
-# Promethean Works website
+# Promethean Forge website
 
-Static site (`index.html`, `style.css`, `assets/`) published with GitHub Pages from `main`. No build step, no dependencies. Instructions for every coding agent.
+Static site (`index.html`, `style.css`, `assets/`) published with Cloudflare Pages from `main`. No build step, no dependencies. Instructions for every coding agent.
 
 ## Git workflow (mandatory)
 
